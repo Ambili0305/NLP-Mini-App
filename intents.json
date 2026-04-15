@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "response": "Hello! I am your student NLP chatbot. How can I help you today?"
+    },
+    {
+      "tag": "python",
+      "patterns": ["python", "learn python", "python roadmap", "loops", "functions"],
+      "response": "Start with variables, loops, functions, then practice NumPy, Pandas, and ML mini-projects."
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": ["ml", "machine learning", "regression", "classification", "clustering"],
+      "response": "Machine Learning includes supervised and unsupervised learning. Start with Linear Regression, Logistic Regression, and K-Means."
+    },
+    {
+      "tag": "nlp",
+      "patterns": ["nlp", "sentiment analysis", "tfidf", "tokenization", "chatbot"],
+      "response": "NLP includes text preprocessing, vectorization, sentiment analysis, and LLM-based applications."
+    },
+    {
+      "tag": "career",
+      "patterns": ["career", "placement", "job", "resume", "interview"],
+      "response": "Focus on strong projects, DSA, ML fundamentals, GitHub portfolio, and mock interviews."
+    },
+    {
+      "tag": "study",
+      "patterns": ["study", "study plan", "exam prep", "revision"],
+      "response": "Break topics into daily goals, revise concepts, and solve practical mini-projects regularly."
+    },
+    {
+      "tag": "project",
+      "patterns": ["project", "final project", "rag", "smart document analyzer"],
+      "response": "Your final project is Smart Document Analyzer using RAG with PDF Q&A and LLM responses."
+    },
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye", "see you", "thanks"],
+      "response": "Glad I could help. Keep learning and all the best!"
+    }
+  ]
+}

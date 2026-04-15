@@ -1,0 +1,8 @@
+Input: hi
+Expected: greeting response
+
+Input: machine learning
+Expected: ML roadmap response
+
+Input: final project
+Expected: Smart Document Analyzer response
